@@ -1,7 +1,6 @@
 const db = require("../models");
 const Cancion = db.cancion;
 const Op = db.Sequelize.Op;
-
 exports.create = (req, res) => {
   // Validate request
   if (!req.body.Nombre ) {

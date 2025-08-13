@@ -1,4 +1,5 @@
 module.exports = (sequelize, Sequelize) => {
+ 
   const Cancion = sequelize.define("cancion", {
     Nombre: {
       type: Sequelize.STRING
